@@ -1,0 +1,26 @@
+{
+  "name": "eidos-travel-hub",
+  "version": "1.0.0",
+  "description": "Travel hacking skills — award optimization, sign-up bonus radar, transfer partner maps, lounge access, and end-to-end booking process.",
+  "author": { "name": "Eidos AGI", "url": "https://github.com/eidos-agi" },
+  "homepage": "https://github.com/eidos-agi/eidos-travel-hub",
+  "repository": "https://github.com/eidos-agi/eidos-travel-hub",
+  "license": "MIT",
+  "keywords": ["travel", "points", "miles", "award-booking", "credit-cards", "agents", "eidos"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Eidos Travel Hub",
+    "shortDescription": "Award optimization, bonus radar, and end-to-end booking process for travel hackers.",
+    "longDescription": "Skills for maximizing travel rewards: track current credit card bonuses vs historical highs, optimize points redemptions across programs, map transfer partners, find lounge access, and execute award bookings step-by-step.",
+    "developerName": "Eidos AGI",
+    "category": "Productivity",
+    "capabilities": ["Travel", "Finance", "Research"],
+    "websiteURL": "https://github.com/eidos-agi/eidos-travel-hub",
+    "defaultPrompt": [
+      "Is this a good time to apply for the Amex Platinum?",
+      "I have 150k Chase UR and want to fly business to Tokyo — what are my options?",
+      "What lounges can I access at JFK with my Amex Platinum and Chase Sapphire Reserve?"
+    ],
+    "brandColor": "#1A4B8C"
+  }
+}

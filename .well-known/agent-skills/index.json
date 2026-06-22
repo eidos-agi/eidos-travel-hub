@@ -1,0 +1,49 @@
+{
+  "skills": [
+    {
+      "name": "bonus-radar",
+      "path": "skills/bonus-radar/SKILL.md",
+      "description": "Current credit card sign-up bonuses vs historical highs — apply/wait/skip verdict per card, checks live sources"
+    },
+    {
+      "name": "points-optimizer",
+      "path": "skills/points-optimizer/SKILL.md",
+      "description": "Given a trip and points balances, rank all award options with transfer paths, CPP estimates, and a booking recommendation"
+    },
+    {
+      "name": "transfer-partner-map",
+      "path": "skills/transfer-partner-map/SKILL.md",
+      "description": "Full transfer partner tree for any points currency — ratios, transfer times, gems vs traps, and best redemptions"
+    },
+    {
+      "name": "credit-card-stack",
+      "path": "skills/credit-card-stack/SKILL.md",
+      "description": "Design an optimal 2-4 card stack for a given spend profile and travel goal, with annual fee math"
+    },
+    {
+      "name": "lounge-access",
+      "path": "skills/lounge-access/SKILL.md",
+      "description": "Find every lounge accessible at an airport given your cards and status, with access method and guest policy"
+    },
+    {
+      "name": "booking-process",
+      "path": "skills/booking-process/SKILL.md",
+      "description": "End-to-end award booking process — search tools, transfer timing, phone scripts, and what to do when it breaks"
+    },
+    {
+      "name": "award-booking-playbook",
+      "path": "skills/award-booking-playbook/SKILL.md",
+      "description": "Strategy for finding award space — timing windows, tools, hidden availability techniques, airline-by-airline patterns"
+    },
+    {
+      "name": "improve-travel-hub",
+      "path": "skills/improve-travel-hub/SKILL.md",
+      "description": "Propose improvements to the Travel Hub — new skills, updated bonus data, corrected award charts, new transfer partners"
+    },
+    {
+      "name": "doctor-travel-hub",
+      "path": "skills/doctor-travel-hub/SKILL.md",
+      "description": "Audit the Travel Hub for stale data, missing skills, broken URLs, and index misalignment — scored health report"
+    }
+  ]
+}

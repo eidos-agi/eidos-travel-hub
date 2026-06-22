@@ -1,0 +1,10 @@
+{
+  "name": "eidos-travel-hub",
+  "version": "1.0.0",
+  "description": "Travel hacking skills — award optimization, sign-up bonus radar, transfer partner maps, lounge access, and end-to-end booking process.",
+  "author": { "name": "Eidos AGI", "url": "https://github.com/eidos-agi" },
+  "homepage": "https://github.com/eidos-agi/eidos-travel-hub",
+  "repository": "https://github.com/eidos-agi/eidos-travel-hub",
+  "license": "MIT",
+  "keywords": ["travel", "points", "miles", "award-booking", "credit-cards", "agents", "eidos"]
+}
